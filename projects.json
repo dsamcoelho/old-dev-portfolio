@@ -27,7 +27,7 @@
             "description":"Gera e armazena seus personagens de RPG de mesa com uma interface que se assemelha a um chat. Esse tem uma história engraçada: Minha equipe e eu tivemos que recomeçar o projeto do zero um dia antes da entrega para uma matéria na faculdade e este foi o resultado. Foi uma ótima experiência de aprendizado pois me forçou a aprender como criar uma API em Next e como utilizar o MongoDB.",
             "actions":{
                 "access":"https://tavern-talk.vercel.app/",
-                "code":"https://github.com/bunny-sammy/tavern-talk"
+                "code":"https://github.com/dsamcoelho/tavern-talk"
             }
         },
         {
@@ -40,8 +40,8 @@
             ],
             "description":"Minha intenção com o design desse projeto era transmitir minha personalidade e paixão por arte mantendo a página legível e intuitiva. Espaços web com este nível de individualidade são o que pretendo continuar construindo no futuro.",
             "actions":{
-                "access":"https://bunny-sammy.github.io/",
-                "code":"https://github.com/bunny-sammy/bunny-sammy.github.io"
+                "access":"https://dsamcoelho.github.io/old-dev-portfolio",
+                "code":"https://github.com/dsamcoelho/old-dev-portfolio"
             }
         },
         {
