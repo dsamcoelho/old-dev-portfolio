@@ -4,7 +4,7 @@ import { Lab } from "../types/labs";
 export const LINKS: Record<string, string> = {
     'email': 'mailto:dsamuel.coelho@hotmail.com',
     'linkedin': 'https://www.linkedin.com/in/dsamcoelho/',
-    'github': 'https://github.com/bunny-sammy',
+    'github': 'https://github.com/dsamcoelho',
 } as const;
 
 export const TOOLS: Record<string, string[]> = {
@@ -20,13 +20,13 @@ export const LABS: Lab[] = [
         id: "js-raycaster",
         year: 2026,
         tags: ["html", "js", "responsive"],
-        link: "https://bunny-sammy.github.io/js-raycaster"
+        link: "https://dsamcoelho.github.io/js-raycaster"
     },
     {
         id: "virtual-gallery",
         year: 2025,
         tags: ["react", "framer-motion", "ts", "scss", "responsive"],
-        link: "https://bunny-sammy.github.io/galeria-digital"
+        link: "https://dsamcoelho.github.io/galeria-digital"
     }
 ]
 
@@ -56,11 +56,11 @@ export const PROJECTS: Project[] = [
         links: [
             {
                 type: "github",
-                url: "https://github.com/bunny-sammy/sonhario-api"
+                url: "https://github.com/dsamcoelho/sonhario-api"
             },
             {
                 type: "view",
-                url: "https://bunny-sammy.github.io/sonhario-api"
+                url: "https://dsamcoelho.github.io/sonhario-api"
             }
         ],
         images: [
@@ -74,7 +74,7 @@ export const PROJECTS: Project[] = [
         links: [
             {
                 type: "github",
-                url: "https://github.com/bunny-sammy/tavern-talk"
+                url: "https://github.com/dsamcoelho/tavern-talk"
             },
             {
                 type: "view",
@@ -113,11 +113,11 @@ export const PROJECTS: Project[] = [
         links: [
             {
                 type: "github",
-                url: "https://github.com/bunny-sammy/bunny-sammy.github.io"
+                url: "https://github.com/dsamcoelho/old-dev-portfolio"
             },
             {
                 type: "view",
-                url: "https://bunny-sammy.github.io"
+                url: "https://dsamcoelho.github.io/old-dev-portfolio"
             }
         ],
         images: [

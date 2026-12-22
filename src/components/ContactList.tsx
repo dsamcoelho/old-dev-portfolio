@@ -15,11 +15,11 @@ export default function ContactList() {
             </a>
             <a target="_blank" className="hover-effect accent" href={LINKS['linkedin']}>
                 <Linkedin />
-                in/dsam.coelho
+                in/dsamcoelho
             </a>
             <a target="_blank" className="hover-effect accent" href={LINKS['github']}>
                 <Github />
-                bunny-sammy
+                dsamcoelho
             </a>
         </ul>
     )
